@@ -79,7 +79,7 @@ if attack_by_land == true
 elsif attack_by_sea == true
   puts "release the shark"
 else
-  puts "release Kevin the octopus"
+  puts "release Kevin the flying octopus"
 end
 ```
 
@@ -317,7 +317,7 @@ However, if your conditional statements are complicated, then using an `if...els
 
 <div class="lesson-content__panel" markdown="1">
 
-1. For more depth, read the [Flow Control](https://launchschool.com/books/ruby/read/flow_control#conditionals) chapter from LaunchSchool's *Introduction to Programming With Ruby*.
+1. For more depth, read the [Flow Control](https://launchschool.com/books/ruby/read/flow_control#conditionals) chapter from LaunchSchool's _Introduction to Programming With Ruby_.
 1. For an overview of flow control, read through this [Ruby Explained: Conditionals and Flow Control](https://www.eriktrautman.com/posts/ruby-explained-conditionals-and-flow-control) article.
 
 </div>
